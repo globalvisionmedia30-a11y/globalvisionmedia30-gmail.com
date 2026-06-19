@@ -1,0 +1,6 @@
+{
+  "name": "Study Assistant",
+  "description": "An AI-powered study assistant to help you learn, summarize notes, and prepare for exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
